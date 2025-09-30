@@ -1,0 +1,39 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;700;900&display=swap');
+*{box-sizing:border-box}
+body{margin:0;font-family:'Noto Sans TC',sans-serif;background:#f2f2f2;color:#222}
+.page{max-width:1100px;margin:24px auto;display:flex;background:#fff;border-radius:4px;overflow:hidden;box-shadow:0 6px 18px rgba(0,0,0,0.08)}
+.left{width:340px;background:#efefef;padding:40px 30px}
+.photo{display:flex;justify-content:center;margin-bottom:20px}
+.photo img{width:180px;height:180px;border-radius:50%;object-fit:cover;border:12px solid #fff;box-shadow:0 6px 18px rgba(0,0,0,0.06)}
+.btn{background:#4a4a46;color:#fff;padding:12px 24px;border-radius:30px;font-weight:700;text-align:center;margin:8px 0 16px 0}
+.contact{list-style:none;padding:0;margin:0 0 8px 0;color:#333}
+.contact li{margin:10px 0}
+.edu .school{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(0,0,0,0.06);font-weight:700;color:#222}
+.exp{padding-left:18px;margin-top:10px}
+.exp li{margin:8px 0;list-style:disc}
+
+.right{flex:1;padding:48px 60px}
+.name h1{margin:0;font-size:56px;letter-spacing:2px;font-weight:900}
+.name h2{margin:6px 0 30px 0;font-size:28px;color:#444;font-weight:400}
+.skills h3,.certs h3,.personality h3{font-size:20px;margin:0 0 12px 0;border-bottom:2px solid transparent;padding-bottom:6px}
+.skill h4{margin:18px 0 6px 0;font-size:18px}
+.skill p{color:#444;line-height:1.7;margin:0}
+.certs .cert-list{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:6px}
+.certs .cert-list div{padding:8px 0;border-bottom:1px solid rgba(0,0,0,0.06)}
+.personality .traits{margin-top:10px;font-weight:700;letter-spacing:2px}
+
+@media (max-width:900px){
+  .page{flex-direction:column;margin:12px}
+  .left{width:100%;padding:28px}
+  .right{padding:28px}
+  .photo img{width:140px;height:140px}
+  .name h1{font-size:36px}
+}
+@media (max-width:480px){
+  .photo img{width:110px;height:110px}
+  .name h1{font-size:28px}
+  .name h2{font-size:18px}
+  .right{padding:18px}
+  .left{padding:18px}
+}
